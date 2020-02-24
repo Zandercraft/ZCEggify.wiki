@@ -28,3 +28,7 @@ This allows you to turn mobs into eggs for easier transport and trading. They ke
 - ZCEggify.NoCost - Gives the ability to capture creatures without a cost.
 
 Notice: For permission of a specific mob, use 'ZCEggify.Catch.<MobName>'. For a list of all mob names, see this [link](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html).
+
+### TODO
+- CostMode BOTH - charges the item and money
+- ~~Throwing egg projectile won't spawn baby chicken on hatch.~~ (Unimportant - Not used in production instance)
