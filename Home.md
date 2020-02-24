@@ -14,5 +14,10 @@ This allows you to turn mobs into eggs for easier transport and trading. They ke
 - Permission-based capturing.
 
 ### Commands
+- /ZCEggify version - Display the current version of the plugin.
+- /ZCEggify update - Check for updates, if there is a new version available, a link to the update will be given.
+- /ZCEggify reload - Reloads the config file.
+- /ZCEggify regenconfig - Regenerate/resets and reloads config file.
+- /ZCEggify spawn - Gives you the configured unique mob capture projectile.
 
 ### Permissions
