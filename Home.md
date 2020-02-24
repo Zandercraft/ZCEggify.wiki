@@ -21,3 +21,10 @@ This allows you to turn mobs into eggs for easier transport and trading. They ke
 - /ZCEggify spawn - Gives you the configured unique mob capture projectile.
 
 ### Permissions
+- ZCEggify.Admin - Performs administrative tasks regarding ZCEggify.
+- ZCEggify.Catch.* - Gives the ability to capture all types of animals and monsters.
+- ZCEggify.Catch.Peaceful - Gives the ability to capture passive mobs.
+- ZCEggify.Catch.Hostile - Gives the ability to capture aggressive mobs.
+- ZCEggify.NoCost - Gives the ability to capture creatures without a cost.
+
+Notice: For permission of a specific mob, use 'ZCEggify.Catch.<MobName>'. For a list of all mob names, see this [link](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html).
